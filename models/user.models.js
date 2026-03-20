@@ -21,7 +21,7 @@ const userSchema = new Schema({
     },
     profilePhotoURL: {
         type: String,
-        default: "../public/images/default.png"
+        default: "/images/default.png"
     },
     role: {
         type: String,

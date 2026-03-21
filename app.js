@@ -12,9 +12,9 @@ const blogRoute = require("./routes/blog.route.js");
 
 
 const app = express();
-const PORT = 8000;
+const PORT = process.env.PORT || 8000;
 
-mongoose.connect("mongodb://localhost:27017/blogify").then((e) => console.log("MongoDB Conncted !!!"));
+mongoose.connect(process.env.MONGO_URL).then((e) => console.log("MongoDB Conncted !!!"));
 
 app.use(express.urlencoded({ extended: false }));
 app.use(cookieParser());
